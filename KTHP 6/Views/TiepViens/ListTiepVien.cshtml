@@ -1,0 +1,7 @@
+﻿@model IEnumerable<KTHP_6.Models.BoPhan>
+
+@foreach(var item in Model)
+{
+    var url = "/TiepVienByBoPhan/" + item.MaBoPhan; 
+    <li ><a href="@url" class=" nav-link">@item.TenBoPhan</a></li>
+}

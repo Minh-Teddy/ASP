@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KTHP 6", "KTHP 6\KTHP 6.csproj", "{D8DDB2B3-C021-462A-95D8-948D7A82EA09}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D8DDB2B3-C021-462A-95D8-948D7A82EA09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8DDB2B3-C021-462A-95D8-948D7A82EA09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8DDB2B3-C021-462A-95D8-948D7A82EA09}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8DDB2B3-C021-462A-95D8-948D7A82EA09}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {05A028AF-68BC-4843-B2CB-B87928A59F67}
+	EndGlobalSection
+EndGlobal
